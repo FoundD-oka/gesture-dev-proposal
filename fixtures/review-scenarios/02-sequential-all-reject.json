@@ -1,0 +1,27 @@
+{
+  "name": "順次レビュー 全件却下",
+  "files": [
+    { "number": 1, "display_name": "src/api/handler.ts", "additions": 5, "deletions": 10, "diff_content": "-old code..." },
+    { "number": 2, "display_name": "src/api/routes.ts", "additions": 3, "deletions": 8, "diff_content": "-removed..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_rejected" },
+    { "action": "mark_rejected" }
+  ],
+  "expected_summary": {
+    "total": 2,
+    "accepted": 0,
+    "rejected": 2,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:rejected",
+    "navigated:next:2",
+    "marked:2:rejected",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

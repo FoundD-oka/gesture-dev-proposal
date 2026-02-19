@@ -1,0 +1,11 @@
+{
+  "name": "不正なJSON入力はキューに入らない",
+  "steps": [
+    { "action": "enqueue_invalid", "request": { "type": "PermissionRequest", "session_id": "", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "enqueue_invalid", "request": { "type": "Unknown", "foo": "bar" } }
+  ],
+  "expected": {
+    "final_results": [],
+    "queue_empty": true
+  }
+}

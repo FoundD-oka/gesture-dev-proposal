@@ -1,0 +1,15 @@
+{
+  "name": "ファイル一覧フォーマット検証",
+  "files": [
+    { "number": 1, "display_name": "src/components/Header.tsx", "additions": 12, "deletions": 3, "diff_content": "+..." },
+    { "number": 2, "display_name": "src/utils/auth.ts", "additions": 45, "deletions": 20, "diff_content": "+..." },
+    { "number": 3, "display_name": "src/styles/header.css", "additions": 8, "deletions": 2, "diff_content": "+..." },
+    { "number": 4, "display_name": "tests/auth.test.ts", "additions": 30, "deletions": 0, "diff_content": "+..." }
+  ],
+  "actions": [
+    { "action": "check_file_list" }
+  ],
+  "expected_file_list": "変更ファイル:\n  [1] src/components/Header.tsx  (+12, -3)\n  [2] src/utils/auth.ts  (+45, -20)\n  [3] src/styles/header.css  (+8, -2)\n  [4] tests/auth.test.ts  (+30, -0)",
+  "expected_summary": null,
+  "expected_events": []
+}

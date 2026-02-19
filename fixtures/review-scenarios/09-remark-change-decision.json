@@ -1,0 +1,34 @@
+{
+  "name": "再マーク: 却下→採用に変更",
+  "files": [
+    { "number": 1, "display_name": "src/rethink.ts", "additions": 15, "deletions": 5, "diff_content": "+..." },
+    { "number": 2, "display_name": "src/keep.ts", "additions": 2, "deletions": 0, "diff_content": "+..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_rejected" },
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "select", "number": 2 },
+    { "action": "mark_accepted" }
+  ],
+  "expected_summary": {
+    "total": 2,
+    "accepted": 2,
+    "rejected": 0,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:rejected",
+    "navigated:next:2",
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "file_selected:2",
+    "marked:2:accepted",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

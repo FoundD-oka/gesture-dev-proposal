@@ -1,0 +1,11 @@
+{
+  "name": "右スワイプ確定",
+  "mode": "review",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": null, "confidence": null, "wrist_x": 0.3, "palm_dx": null },
+    { "timestamp_ms": 100, "gesture_label": null, "confidence": null, "wrist_x": 0.38, "palm_dx": null },
+    { "timestamp_ms": 200, "gesture_label": null, "confidence": null, "wrist_x": 0.46, "palm_dx": null },
+    { "timestamp_ms": 300, "gesture_label": null, "confidence": null, "wrist_x": 0.55, "palm_dx": null }
+  ],
+  "expected": [{ "gesture": "swipe_right", "timestamp_ms": 200 }]
+}

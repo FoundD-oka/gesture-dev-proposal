@@ -1,0 +1,12 @@
+{
+  "name": "クールダウン500ms内の再入力は無視",
+  "mode": "approval",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": "Thumb_Up", "confidence": 0.92, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 250, "gesture_label": "Thumb_Up", "confidence": 0.93, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 300, "gesture_label": null, "confidence": null, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 400, "gesture_label": "Thumb_Up", "confidence": 0.91, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 650, "gesture_label": "Thumb_Up", "confidence": 0.90, "wrist_x": null, "palm_dx": null }
+  ],
+  "expected": [{ "gesture": "thumbs_up", "timestamp_ms": 250 }]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "複数セッション 2番目を先に選択",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_A", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_B", "tool_name": "Read", "timestamp": "2026-02-19T10:00:01.000Z" } },
+    { "action": "select", "session_id": "sess_B" },
+    { "action": "decide", "decision": "allow", "decided_by": "gesture" },
+    { "action": "decide", "decision": "allow", "decided_by": "gesture" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_B", "decision": "allow", "decided_by": "gesture" },
+      { "session_id": "sess_A", "decision": "allow", "decided_by": "gesture" }
+    ],
+    "queue_empty": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "前後ナビゲーション",
+  "files": [
+    { "number": 1, "display_name": "src/a.ts", "additions": 1, "deletions": 0, "diff_content": "+a" },
+    { "number": 2, "display_name": "src/b.ts", "additions": 2, "deletions": 1, "diff_content": "+b" },
+    { "number": 3, "display_name": "src/c.ts", "additions": 3, "deletions": 2, "diff_content": "+c" }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "navigate_next" },
+    { "action": "navigate_next" },
+    { "action": "navigate_prev" },
+    { "action": "mark_accepted" },
+    { "action": "mark_accepted" },
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" }
+  ],
+  "expected_summary": {
+    "total": 3,
+    "accepted": 3,
+    "rejected": 0,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "navigated:next:2",
+    "navigated:next:3",
+    "navigated:prev:2",
+    "marked:2:accepted",
+    "navigated:next:3",
+    "marked:3:accepted",
+    "file_selected:1",
+    "marked:1:accepted",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

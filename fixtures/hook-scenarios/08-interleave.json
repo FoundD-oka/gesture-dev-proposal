@@ -1,0 +1,16 @@
+{
+  "name": "入れ替わり: 処理中に新リクエスト到着",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_A", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "decide", "decision": "allow", "decided_by": "gesture" },
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_B", "tool_name": "Bash", "timestamp": "2026-02-19T10:00:05.000Z" } },
+    { "action": "decide", "decision": "deny", "decided_by": "gesture" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_A", "decision": "allow", "decided_by": "gesture" },
+      { "session_id": "sess_B", "decision": "deny", "decided_by": "gesture" }
+    ],
+    "queue_empty": true
+  }
+}

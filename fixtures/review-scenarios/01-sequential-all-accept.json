@@ -1,0 +1,31 @@
+{
+  "name": "順次レビュー 全件採用",
+  "files": [
+    { "number": 1, "display_name": "src/components/Header.tsx", "additions": 12, "deletions": 3, "diff_content": "+import React..." },
+    { "number": 2, "display_name": "src/utils/auth.ts", "additions": 45, "deletions": 20, "diff_content": "+export function..." },
+    { "number": 3, "display_name": "tests/auth.test.ts", "additions": 30, "deletions": 0, "diff_content": "+describe(..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "mark_accepted" },
+    { "action": "mark_accepted" }
+  ],
+  "expected_summary": {
+    "total": 3,
+    "accepted": 3,
+    "rejected": 0,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "marked:2:accepted",
+    "navigated:next:3",
+    "marked:3:accepted",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

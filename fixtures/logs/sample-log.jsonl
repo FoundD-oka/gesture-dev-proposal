@@ -1,0 +1,2 @@
+{"timestamp":"2026-02-19T22:37:00.000Z","mode":"approval","gesture_type":"thumbs_up","result":"allow","session_id":"sess_abc123","latency_ms":150,"fallback_used":false,"timeout":false}
+{"timestamp":"2026-02-19T22:37:05.000Z","mode":"normal","gesture_type":null,"result":"idle","session_id":"sess_abc123","latency_ms":0,"fallback_used":false,"timeout":false}

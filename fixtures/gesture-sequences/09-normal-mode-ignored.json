@@ -1,0 +1,9 @@
+{
+  "name": "通常モードではジェスチャー無視 (BR-001)",
+  "mode": "normal",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": "Thumb_Up", "confidence": 0.95, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 250, "gesture_label": "Thumb_Up", "confidence": 0.95, "wrist_x": null, "palm_dx": null }
+  ],
+  "expected": []
+}

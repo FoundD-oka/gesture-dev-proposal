@@ -1,0 +1,31 @@
+{
+  "name": "混在: 採用2件+却下1件",
+  "files": [
+    { "number": 1, "display_name": "src/index.ts", "additions": 2, "deletions": 0, "diff_content": "+export..." },
+    { "number": 2, "display_name": "src/broken.ts", "additions": 100, "deletions": 50, "diff_content": "+bad code..." },
+    { "number": 3, "display_name": "tests/index.test.ts", "additions": 10, "deletions": 0, "diff_content": "+test..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "mark_rejected" },
+    { "action": "mark_accepted" }
+  ],
+  "expected_summary": {
+    "total": 3,
+    "accepted": 2,
+    "rejected": 1,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "marked:2:rejected",
+    "navigated:next:3",
+    "marked:3:accepted",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

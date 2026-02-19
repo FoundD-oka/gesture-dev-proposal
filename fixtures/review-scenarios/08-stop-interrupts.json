@@ -1,0 +1,26 @@
+{
+  "name": "Stop(グー)で中断→残りpending",
+  "files": [
+    { "number": 1, "display_name": "src/x.ts", "additions": 3, "deletions": 1, "diff_content": "+..." },
+    { "number": 2, "display_name": "src/y.ts", "additions": 4, "deletions": 2, "diff_content": "+..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "stop" }
+  ],
+  "expected_summary": {
+    "total": 2,
+    "accepted": 1,
+    "rejected": 0,
+    "pending": 1,
+    "all_reviewed": false
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "summary_generated",
+    "session_ended:stop"
+  ]
+}

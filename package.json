@@ -1,0 +1,19 @@
+{
+  "name": "gesture-dev",
+  "version": "0.1.0",
+  "description": "Hands-free AI-driven development environment - gesture recognition for Claude Code",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "zod": "^3.24.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "重複session_idは無視される",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_dup", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_dup", "tool_name": "Bash", "timestamp": "2026-02-19T10:00:01.000Z" } },
+    { "action": "decide", "decision": "allow", "decided_by": "gesture" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_dup", "decision": "allow", "decided_by": "gesture" }
+    ],
+    "queue_empty": true
+  }
+}

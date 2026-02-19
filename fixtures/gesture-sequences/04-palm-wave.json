@@ -1,0 +1,10 @@
+{
+  "name": "パー振り（拒否）確定",
+  "mode": "approval",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": "Open_Palm", "confidence": 0.85, "wrist_x": null, "palm_dx": 0.07 },
+    { "timestamp_ms": 100, "gesture_label": "Open_Palm", "confidence": 0.88, "wrist_x": null, "palm_dx": 0.06 },
+    { "timestamp_ms": 250, "gesture_label": "Open_Palm", "confidence": 0.90, "wrist_x": null, "palm_dx": 0.08 }
+  ],
+  "expected": [{ "gesture": "open_palm_wave", "timestamp_ms": 250 }]
+}

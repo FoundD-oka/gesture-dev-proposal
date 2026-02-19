@@ -1,0 +1,13 @@
+{
+  "name": "単一セッション タイムアウト→deny",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_03", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "wait_timeout" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_03", "decision": "deny", "decided_by": "timeout" }
+    ],
+    "queue_empty": true
+  }
+}

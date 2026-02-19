@@ -1,0 +1,10 @@
+{
+  "name": "低信頼度は棄却",
+  "mode": "approval",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": "Thumb_Up", "confidence": 0.3, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 100, "gesture_label": "Thumb_Up", "confidence": 0.4, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 250, "gesture_label": "Thumb_Up", "confidence": 0.35, "wrist_x": null, "palm_dx": null }
+  ],
+  "expected": []
+}

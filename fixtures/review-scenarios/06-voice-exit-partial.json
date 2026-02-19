@@ -1,0 +1,27 @@
+{
+  "name": "途中終了(音声「終了」)→残りpending",
+  "files": [
+    { "number": 1, "display_name": "src/one.ts", "additions": 5, "deletions": 0, "diff_content": "+..." },
+    { "number": 2, "display_name": "src/two.ts", "additions": 3, "deletions": 1, "diff_content": "+..." },
+    { "number": 3, "display_name": "src/three.ts", "additions": 7, "deletions": 2, "diff_content": "+..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "voice_exit" }
+  ],
+  "expected_summary": {
+    "total": 3,
+    "accepted": 1,
+    "rejected": 0,
+    "pending": 2,
+    "all_reviewed": false
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "summary_generated",
+    "session_ended:voice_exit"
+  ]
+}

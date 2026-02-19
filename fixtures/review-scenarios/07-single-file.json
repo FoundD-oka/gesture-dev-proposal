@@ -1,0 +1,23 @@
+{
+  "name": "単一ファイル レビュー",
+  "files": [
+    { "number": 1, "display_name": "README.md", "additions": 20, "deletions": 5, "diff_content": "+# Updated..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" }
+  ],
+  "expected_summary": {
+    "total": 1,
+    "accepted": 1,
+    "rejected": 0,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:1",
+    "marked:1:accepted",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "グー（Stop）ホールド確定",
+  "mode": "approval",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": "Closed_Fist", "confidence": 0.88, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 100, "gesture_label": "Closed_Fist", "confidence": 0.90, "wrist_x": null, "palm_dx": null },
+    { "timestamp_ms": 250, "gesture_label": "Closed_Fist", "confidence": 0.91, "wrist_x": null, "palm_dx": null }
+  ],
+  "expected": [{ "gesture": "fist", "timestamp_ms": 250 }]
+}

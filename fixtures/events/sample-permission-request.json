@@ -1,0 +1,6 @@
+{
+  "type": "PermissionRequest",
+  "session_id": "sess_abc123",
+  "tool_name": "Write",
+  "timestamp": "2026-02-19T22:37:00.000Z"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "複数セッション 未選択タイムアウト→deny",
+  "description": "1件目は自動ルーティングでタイムアウト→deny。2件目が自動ルーティングされてタイムアウト→deny。",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_A", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_B", "tool_name": "Bash", "timestamp": "2026-02-19T10:00:01.000Z" } },
+    { "action": "wait_timeout" },
+    { "action": "wait_timeout" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_A", "decision": "deny", "decided_by": "timeout" },
+      { "session_id": "sess_B", "decision": "deny", "decided_by": "timeout" }
+    ],
+    "queue_empty": true
+  }
+}

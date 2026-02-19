@@ -1,0 +1,13 @@
+{
+  "name": "単一セッション Stop→deny",
+  "steps": [
+    { "action": "enqueue", "request": { "type": "PermissionRequest", "session_id": "sess_04", "tool_name": "Write", "timestamp": "2026-02-19T10:00:00.000Z" } },
+    { "action": "decide", "decision": "deny", "decided_by": "stop" }
+  ],
+  "expected": {
+    "final_results": [
+      { "session_id": "sess_04", "decision": "deny", "decided_by": "stop" }
+    ],
+    "queue_empty": true
+  }
+}

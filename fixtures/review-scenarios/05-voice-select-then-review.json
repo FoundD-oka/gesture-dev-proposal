@@ -1,0 +1,37 @@
+{
+  "name": "音声選択(番号ジャンプ)→レビュー",
+  "files": [
+    { "number": 1, "display_name": "src/first.ts", "additions": 5, "deletions": 0, "diff_content": "+..." },
+    { "number": 2, "display_name": "src/second.ts", "additions": 10, "deletions": 3, "diff_content": "+..." },
+    { "number": 3, "display_name": "src/third.ts", "additions": 8, "deletions": 2, "diff_content": "+..." },
+    { "number": 4, "display_name": "src/fourth.ts", "additions": 15, "deletions": 5, "diff_content": "+..." }
+  ],
+  "actions": [
+    { "action": "select", "number": 3 },
+    { "action": "mark_accepted" },
+    { "action": "select", "number": 1 },
+    { "action": "mark_accepted" },
+    { "action": "mark_accepted" },
+    { "action": "mark_rejected" }
+  ],
+  "expected_summary": {
+    "total": 4,
+    "accepted": 3,
+    "rejected": 1,
+    "pending": 0,
+    "all_reviewed": true
+  },
+  "expected_events": [
+    "file_selected:3",
+    "marked:3:accepted",
+    "navigated:next:4",
+    "file_selected:1",
+    "marked:1:accepted",
+    "navigated:next:2",
+    "marked:2:accepted",
+    "navigated:next:4",
+    "marked:4:rejected",
+    "summary_generated",
+    "session_ended:all_reviewed"
+  ]
+}

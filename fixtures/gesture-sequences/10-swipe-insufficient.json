@@ -1,0 +1,10 @@
+{
+  "name": "スワイプ距離不足で不確定",
+  "mode": "review",
+  "frames": [
+    { "timestamp_ms": 0, "gesture_label": null, "confidence": null, "wrist_x": 0.5, "palm_dx": null },
+    { "timestamp_ms": 100, "gesture_label": null, "confidence": null, "wrist_x": 0.52, "palm_dx": null },
+    { "timestamp_ms": 200, "gesture_label": null, "confidence": null, "wrist_x": 0.54, "palm_dx": null }
+  ],
+  "expected": []
+}

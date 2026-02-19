@@ -1,0 +1,9 @@
+[project]
+name = "gesture-dev"
+version = "0.1.0"
+description = "Gesture recognition engine for hands-free AI development"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
